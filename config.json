@@ -1,0 +1,10 @@
+{
+    "telegram_token": "8261042781:AAEHy6d_i86NW_-Fccwr9UfXkpKUF8DHC_I",
+    "platform": "PS",
+    "budget_max": 1000000,
+    "profit_threshold": 10,
+    "watchlist": ["Lionel Messi", "Cristiano Ronaldo", "Kylian Mbappé"],
+    "update_interval_minutes": 15,
+    "chat_id": 303404790
+
+}
